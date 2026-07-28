@@ -162,8 +162,7 @@ Automated-Invoice-Processing/
 │   └── extracted_output.json
 │
 ├── README.md
-├── requirements.txt
-└── LICENSE
+
 ```
 
 # 💻 Lambda Processing
